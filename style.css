@@ -1,0 +1,17 @@
+.left-section{
+    width: 300px;
+    background-color: #db67db;
+}
+
+.right-section{
+    width: 300px;
+    background-color: #db67db;
+;
+}
+
+.middle-section{
+    width: calc(100% - 600px);
+    background-color: rgb(255, 255, 255);
+    left: 300px;
+}   
+
